@@ -47,6 +47,7 @@ pudate              [String] Pickup date (YYYY-MM-DD)
 webordno            [Number] Web order number
 eventtype           [String] Event Type (max length 30)
 comments            [String] Any special instructions or notes entered by the customer (max length 3000)
+canceled            [Boolean] Set to true to flag that this order was canceled
 items               [Array] Order items
 	itemid *            [String] Unique ID for the item (max length 50)
 	qty *               [Number] Item quantity
@@ -91,6 +92,7 @@ POST https://partytrackservices.com/orders
     "webordno": 10000,
     "eventtype": "",
     "comments": "Any special instructions",
+    "canceled": false,
     "items": [
         {
             "itemid": "FWSSGT",
